@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">My Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Hello, I'm</h2>
+      <h1>VISHAL JISHNU K</h1>
+      <p>A passionate beginner developer exploring the world of web development.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-img">
+      <img src="profil .png" alt="Your Profile Picture">
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm an aspiring web developer eager to learn and create. I enjoy turning ideas into functional and aesthetically pleasing websites.<br> journey in web development is just beginning, and I'm constantly seeking new challenges and opportunities to grow my skills.
+    </p>
+    <p>
+      Outside of coding, you can find me enjoying playing outdoor games.<br> believe in continuous learning and always strive to improve myself, both professionally and personally.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>C</li>
+      <li>Python</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+      <li>Basic React</li>
+      <li>Problem Solving</li>
+      <li>Learning Agility</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+      <h3>Project 1: Interactive Gallery</h3>
+      <p>Developed a responsive image gallery using HTML, CSS Grid, and JavaScript for dynamic filtering.</p>
+      <a href="#" class="btn">Live Demo</a>
+      <a href="#" class="btn">GitHub Repo</a>
+    </div>
+
+    <div class="project">
+      <h3>Project 2: To-Do List App</h3>
+      <p>A simple yet functional To-Do list application built with vanilla JavaScript, demonstrating DOM manipulation.</p>
+      <a href="#" class="btn">Live Demo</a>
+      <a href="#" class="btn">GitHub Repo</a>
+    </div>
+
+    <div class="project">
+      <h3>Project 3: Personal Blog Page</h3>
+      <p>Designed and coded a static blog page with responsive layouts using Flexbox and media queries.</p>
+      <a href="#" class="btn">Live Demo</a>
+      <a href="#" class="btn">GitHub Repo</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <p>Have a question or just want to say hi? Feel free to reach out!</p>
+    <p>Email: vishaljishnu02@gmail.com</p>
+    <p>GitHub: https://github.com/vishaljishnu0220/portfolio.git Profile</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2023 [VISHAL JISHNU K]. All rights reserved.</p>
+  </footer>
+  <script>
+    const toggle = document.getElementById('theme-toggle');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+    });
+  </script>
+
+</body>
+</html>
